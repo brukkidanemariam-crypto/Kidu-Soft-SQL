@@ -1,0 +1,10 @@
+<resources>
+    <color name="ks_navy">#1E3A8A</color>
+    <color name="ks_dark_bg">#0F172A</color>
+    <color name="ks_panel">#1E293B</color>
+    <color name="ks_accent">#38BDF8</color>
+    <color name="ks_green">#15803D</color>
+    <color name="ks_red">#DC2626</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
